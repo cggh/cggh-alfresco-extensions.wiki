@@ -1,5 +1,5 @@
 ## java
-org.cggh.web.extensibility
+###org.cggh.web.extensibility
 
 Evaluator to determine site membership - used in /cggh-share-extensions/src/main/resources/alfresco/site-data/extensions/collaborationPages.xml
 
@@ -39,3 +39,31 @@ High level layout/title for Collaboration List and Overview pages - shouldn't ne
 ### /cggh-share-extensions/src/main/resources/alfresco/web-extension/custom-slingshot-application-context.xml
 
 Define messages and doclib evaluators for collaborations (used in share-config-custom.xml)
+
+
+### /cggh-share-extensions/src/main/resources/META-INF/components/documentlibrary/cggh-collab-renderer.js
+
+Used to customize the folder view in the Collaborations document
+
+### /cggh-share-extensions/src/main/resources/META-INF/components/documentlibrary/email-actions.js
+
+Not used action to email doc
+
+### /cggh-share-extensions/src/main/resources/META-INF/components/folder-details/groups
+
+Add details of members of Collaboration LDAP groups to page (not working?)
+
+### /cggh-share-extensions/src/main/resources/META-INF/components/page
+
+The actual rendering code for the Collaborations and Overview pages
+
+### /cggh-share-extensions/src/main/resources/META-INF/components/wiki/wiki.css
+
+Customization of wiki CSS - primarily links and list items
+
+
+### /cggh-share-extensions/src/main/resources/META-INF/share-config-custom.xml
+
+### /cggh-share-extensions/src/main/resources/org/springframework/extensions/surf/spring-surf-extensibility-context.xml
+
+Definition of custom evaluators
