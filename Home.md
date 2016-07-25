@@ -11,3 +11,5 @@ This page lists the customizations implemented
 * Collaborations content model, associated pages and customizations
 
 The files where these changes have been made are listed in other pages in this wiki
+
+Other customizations are done via scripts in the Repository
