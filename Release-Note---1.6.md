@@ -11,6 +11,7 @@ Update alfresco-discusions
   * Provide a link between attachments/files mentioned in discussions and the discussion
   * Fix incoming mail from secondary address (Company Details email in the profile)
 
+Improved viewing of emails (https://github.com/deas/contentreich-eml)
 
 1.6.0
 
