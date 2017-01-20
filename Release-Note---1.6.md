@@ -33,5 +33,5 @@ Technical/Admin
   * Upgrade to SDK 3
   * Update javascript console module
   * Use share-site-creators module instead of custom code (now SITE_CREATORS group)
-  * Include Order of the Bee support tools (https://github.com/AFaust/ootbee-support-tools)
+  * Include Order of the Bee support tools (https://github.com/OrderOfTheBee/ootbee-support-tools)
   * Refactoring into more focused modules
