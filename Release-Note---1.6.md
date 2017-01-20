@@ -1,3 +1,7 @@
+1.6.2
+
+Fix for wiki and discussion items edited by somebody who is no longer a site member
+
 1.6.1
 
 Load avatar(user picture) from LDAP for consistency with the website  
@@ -6,10 +10,10 @@ Authenticate using mail address in LDAP instead of Alfresco username for better 
 Published Article now available as an aspect
   * Auto fill publication details e.g. enter the DOI, then PMID and citation text are auto populated
 
-Update alfresco-discusions
+Update alfresco-discusions (https://github.com/malariagen/alfresco-discussions)
   * Support for attachments in incoming mail
   * Provide a link between attachments/files mentioned in discussions and the discussion
-  * Fix incoming mail from secondary address (Company Details email in the profile)
+  * Fix incoming mail from secondary address (Use "Company Details email" in the profile) e.g. if using gmail for work email
 
 Improved viewing of emails (https://github.com/deas/contentreich-eml)
 
