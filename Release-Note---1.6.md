@@ -1,6 +1,7 @@
 1.6.2
 
 Fix for wiki and discussion items edited by somebody who is no longer a site member
+Add workflows based around the sample status report
 
 1.6.1
 
