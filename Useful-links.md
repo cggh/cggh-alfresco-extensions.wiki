@@ -1,0 +1,5 @@
+* [Admin console](https://alfresco.malariagen.net/alfresco/s/admin/admin-communitysummary)
+* [Discord channel](https://discord.gg/CdNhr6Yb)
+* [Alfresco community](https://hub.alfresco.com/)
+* [Alfresco docs](https://docs.alfresco.com/)
+* [Developer tutorials](https://ecmarchitect.com/alfresco-developer-series)
